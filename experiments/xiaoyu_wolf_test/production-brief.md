@@ -1,14 +1,15 @@
 # Xiao Yu + Gray Wolf — 15-second clay animation test
 
-Status: approved revised test brief, 2026-12-07. This supersedes the earlier 5-second timing brief.
+Status: revised approved test brief, 2026-12-07. This supersedes the earlier 5-second timing brief and clarifies Xiao Yu's frozen V1.0 hood placement.
 
 ## Objective
 Produce a 15-second vertical 9:16 visual/action test in handmade oil-clay stop-motion style. This is a custom technical test, not a standard-length lemo-animi final film.
 
 ## Frozen character references — authoritative
-- Xiao Yu: use the user's frozen V1.0 girl character standard sheet. She is a little girl with a rounded face, large dark eyes, rosy cheeks, dense sculpted brown curls, yellow hooded raincoat and red rain boots. Preserve the original face, hair silhouette, proportions and outfit. Never reinterpret her as a boy.
+- Xiao Yu: use the user's frozen V1.0 girl character standard sheet as the exact visual source. She is a little girl with a rounded face, large dark eyes, rosy cheeks, dense sculpted brown curls, a yellow hooded raincoat and red rain boots. Preserve the original face, hair silhouette, proportions, coat cut, buttons, pockets, cuffs, boots and clay surface details. Never reinterpret her as a boy.
+- **Critical hood placement:** V1.0 shows a yellow raincoat WITH an attached hood, but the hood is DOWN/resting behind her neck and shoulders. It is not a separate hat and is NOT worn over her head. Keep her entire curly hairstyle fully visible and unobstructed. Do not place any hood, cap, hat or fabric over the top of her head in any frame. The hood may be visible behind the neck as part of the coat, matching the V1.0 turnaround.
 - Gray wolf: use the exact gray-wolf turnaround/expression/action sheet supplied by the user on 2026-12-07 (the 1536×1024 sheet with four full-body views across the top, five head expressions in the middle, and three poses along the bottom). Key identity: squat, sturdy gray clay wolf; pointed ears with pink inner ears; three small top tufts; thick dark eyebrows; amber eyes; large black nose; broad pale beige muzzle and cheeks; two small visible fangs; layered pale chest/belly tufts; short sturdy limbs; thick bushy tail with pale beige tip. The sheet includes the sick/tired head with a pale cloth on top and the curled lying-sick pose. This exact uploaded sheet supersedes any previously misidentified wolf reference.
-- Do not redesign either character. All action/close-up assets must use the relevant frozen reference image as an image reference. Reject any generated result that changes character identity.
+- Do not redesign either character. All action/close-up assets must use the relevant frozen reference image as an image reference. Reject any generated result that changes character identity or clothing construction.
 
 ## Look and setting
 - Style package: `clay` (handmade oil-clay stop motion).
@@ -33,7 +34,7 @@ One continuous shot, exactly 15.0 seconds, 24 fps, on twos (180 drawings):
 - If online voice generation is unavailable, stop and report the blocker rather than silently replacing the line with an offline voice.
 
 ## Acceptance checks
-1. Xiao Yu is unmistakably the frozen V1.0 girl: face, dense curls, yellow raincoat, red boots and proportions match.
+1. Xiao Yu matches the frozen V1.0 image and turnaround: face, dense curls fully visible, yellow hooded raincoat with hood DOWN behind neck (never on head), coat details, red boots and proportions.
 2. Wolf matches the exact user-supplied wolf sheet: face, ear shape, tufts, amber eyes, muzzle, fangs, body build, tail and sick pose.
 3. Both read as physical handmade oil clay, not ink/watercolor, picture-book illustration, photorealism or smooth plastic.
 4. Spatial continuity: Xiao Yu enters from left; wolf remains on right.
