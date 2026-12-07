@@ -1,0 +1,17 @@
+[CHARACTER ACTION SHEET — hero_notice_sheet, 8 cells]
+
+Use the exact frozen Xiao Yu V1.0 character reference image supplied by the user. Match the same girl's face, dense brown curl silhouette, 2.8–3-head proportions, yellow raincoat with identical buttons/pockets/cuffs/hem and red rain boots. Her attached raincoat hood stays DOWN behind her neck/shoulders in all eight cells; the hood must never cover her hair or sit on top of her head. No hat or head accessory.
+
+Create a 4-column × 2-row sprite sheet with exactly 8 equally sized full-body cells, transparent background, consistent scale and front 3/4 camera view. Generous spacing, no overlap, no text, no labels, no borders, no extra props.
+
+Pose sequence:
+1. settled standing, neutral curious expression, feet planted;
+2. eyes glance toward screen-right, head turns slightly right;
+3. eyebrows lift, eyes widen in mild surprise;
+4. surprise softens into concern, mouth slightly open;
+5. shoulders relax, arms lower naturally, feet remain planted;
+6. upper body leans forward a little from the hips, feet do not slide;
+7. holds the gentle concerned lean, brows angled with empathy;
+8. final stable concerned pose looking toward screen-right.
+
+Keep the lower body and boots fully visible in every cell. No touching, reaching, waving, pointing, running, jumping, kneeling or changing clothes. Handmade physical oil-clay stop-motion puppet, visible fingerprints, pinch marks and tool marks; warm soft light. No watercolor, ink, illustration, plastic or CGI.
