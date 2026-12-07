@@ -90,6 +90,7 @@ RENDER_BLOCK = r'''def render(pic, st, shots, ts, D, hero=None):
     cell, _, state = st
     cam, sh = animi.cam_at(shots, pic, W, H)
     frame = cam.plate(D['plates'][sh['bg']], par=PAR)
+    draw_layers(frame, D, cam, sh, pic, front=False)
     put(frame, D, cam, cell, state.get('x', 0), sh['ground'],
         D['sc']['act'] * sh.get('k', 1.0), pic, ts, hero,
         idle=state.get('idle', False), anchor='body', sh=sh, jit=1.0)
@@ -99,7 +100,6 @@ RENDER_BLOCK = r'''def render(pic, st, shots, ts, D, hero=None):
             D['sc']['wolf'] * sh.get('wolf_k', 1.0), pic, ts, hero=None,
             main=False, idle=state.get('wolf_idle', True), sh=sh,
             jit=state.get('wolf_jit', 0.45), salt='gray_wolf')
-    draw_layers(frame, D, cam, sh, pic, front=False)
     draw_layers(frame, D, cam, sh, pic, front=True)
     if sh.get('dark'):
         frame = animi.darken(frame, sh['dark'])
