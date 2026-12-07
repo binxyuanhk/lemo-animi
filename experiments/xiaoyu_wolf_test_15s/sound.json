@@ -1,0 +1,97 @@
+{
+  "style": "clay",
+  "dur": 15,
+  "name": "xiaoyu_wolf_test_15s",
+  "lang": "en",
+  "vo": [
+    {
+      "id": "L1",
+      "t": 12,
+      "text": "Oh! Are you okay?"
+    }
+  ],
+  "music": {
+    "sections": [
+      {
+        "t": 0,
+        "energy": 0.18
+      },
+      {
+        "t": 4,
+        "energy": 0.28
+      },
+      {
+        "t": 9,
+        "energy": 0.22
+      },
+      {
+        "t": 12,
+        "energy": 0.16
+      },
+      {
+        "t": 14.5,
+        "energy": 0.12,
+        "end": true
+      }
+    ],
+    "hits": [
+      {
+        "t": 4,
+        "kind": "accent"
+      },
+      {
+        "t": 9,
+        "kind": "accent"
+      }
+    ]
+  },
+  "foley": [
+    {
+      "t": 0.55,
+      "kind": "step",
+      "v": 0.32,
+      "pan": -0.7,
+      "pitch": 1.2
+    },
+    {
+      "t": 1.25,
+      "kind": "step",
+      "v": 0.32,
+      "pan": -0.65,
+      "pitch": 1.2
+    },
+    {
+      "t": 2,
+      "kind": "step",
+      "v": 0.32,
+      "pan": -0.58,
+      "pitch": 1.2
+    },
+    {
+      "t": 2.75,
+      "kind": "step",
+      "v": 0.32,
+      "pan": -0.5,
+      "pitch": 1.2
+    },
+    {
+      "t": 3.45,
+      "kind": "step",
+      "v": 0.28,
+      "pan": -0.42,
+      "pitch": 1.2
+    },
+    {
+      "t": 9.6,
+      "kind": "squish",
+      "v": 0.22,
+      "pan": 0.55
+    },
+    {
+      "t": 10.6,
+      "kind": "tap",
+      "v": 0.18,
+      "pan": 0.55
+    }
+  ]
+}
