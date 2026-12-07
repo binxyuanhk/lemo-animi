@@ -1,0 +1,19 @@
+[CHARACTER ACTION SHEET — hero_walk_sheet, 8 cells]
+
+Use the exact frozen Xiao Yu V1.0 character reference image supplied by the user. This is an asset-consistency task, not a character redesign.
+
+Create one clean 4-column × 2-row sprite sheet with exactly 8 equally sized cells. Each cell contains the SAME full-body little girl, same scale, same camera angle (front 3/4 view), with generous transparent spacing between cells. Transparent background, no ground, no cast shadow, no text, no labels, no cell borders.
+
+Identity must match V1.0: girl aged about 8–10, approximately 2.8–3 heads tall, round face, large black eyes, rosy cheeks, small nose and mouth, dense sculpted brown curls with the exact same volume and silhouette, yellow hooded raincoat with the same buttons, front pockets, cuffs and hem, bright red rain boots. The raincoat's attached hood is DOWN behind her neck/shoulders. The hood is NOT worn on her head. Keep the entire curly hairstyle unobstructed and fully visible in every cell. Do not add a hat, cap, headband, hood over hair, or any headwear.
+
+Action progression, one pose per cell, left to right then next row: 
+1. left foot forward, right foot back, arms naturally counter-swing;
+2. right foot forward, left foot back;
+3. left foot forward, gentle body weight shift;
+4. right foot forward, coat hem follows slightly;
+5. left foot forward, curls bounce subtly;
+6. right foot forward, arms counter-swing;
+7. small final step, body beginning to slow;
+8. both red boots planted, settled standing pose, facing toward screen-right as if noticing something.
+
+Physical handmade oil-clay puppet, sculpted clay clothes (not real fabric), visible fingerprints and pinch marks, warm soft studio daylight, realistic miniature stop-motion photography. Not 2D, not ink, not watercolor, not picture-book illustration, not smooth plastic or CGI. No extra characters or objects.
