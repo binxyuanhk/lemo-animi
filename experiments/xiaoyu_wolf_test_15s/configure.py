@@ -25,7 +25,7 @@ LOAD_BLOCK = r'''def load():
         c, a = sheet(prefix)
         cells.update(c)
         info.update(a)
-    hero_scale = HERO_H / info['hero_walk_0']['height']
+    hero_scale = HERO_H / info['hero_notice_0']['height']
     wolf_scale = (SHORT * 0.30) / info['wolf_sick_headrise_0']['height']
     assets, _ = animi.load_tr_assets(INFO, SRC, f'{WORK}/cells')
     return dict(plates=plates, cells=cells, info=info,
