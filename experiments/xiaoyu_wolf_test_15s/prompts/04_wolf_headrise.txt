@@ -1,0 +1,21 @@
+[CHARACTER ACTION SHEET — wolf_sick_headrise_sheet, 8 cells]
+
+Use the exact user-supplied gray wolf character model sheet (uploaded 2026-12-07) as the sole identity reference. Do not invent or redesign the wolf.
+
+Create a 4-column × 2-row sprite sheet, exactly 8 equally sized cells, transparent background, consistent scale and camera view (front 3/4 view facing screen-left toward Xiao Yu). Full body in every cell, including all four paws and the thick tail. No text, labels, borders, extra characters or props.
+
+Preserve exact identity: squat sturdy gray clay wolf, pointed ears with pink inner ears, three small top tufts, thick dark eyebrows, amber eyes, large black nose, broad pale beige muzzle and cheeks, two small visible fangs, layered pale chest/belly tufts, short sturdy limbs, thick bushy tail with pale beige tip. Match the model sheet's head shape, cheek volume, eye spacing, muzzle width, brow shape and body proportions.
+
+Sick-state continuity: the wolf begins in the exact curled/lying sick pose from the reference, with the pale compress cloth on its forehead, tired drooping expression, body planted on the ground, positioned facing screen-left. The pale forehead cloth stays attached in all 8 cells. Only the head/neck and facial expression change; body, paws, torso and tail remain planted in exactly the same location.
+
+Pose progression:
+1. head low, eyes tired and nearly closed;
+2. eyes open slightly, gaze moves toward screen-left;
+3. chin lifts a little, ears remain in same shape;
+4. head lifts slowly to a low raised angle;
+5. head continues to rise, eyes focus toward screen-left;
+6. head reaches a comfortable raised angle, mouth closed;
+7. holds the raised head, expression still weak but attentive;
+8. final raised-head pose looking toward Xiao Yu.
+
+Physical handmade oil-clay stop-motion puppet, visible fingerprints, sculpted fur clumps and tool marks, warm soft daylight. Not a realistic animal, not ink, not watercolor, not illustration, not smooth plastic/CGI.
